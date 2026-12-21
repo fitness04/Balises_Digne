@@ -3,7 +3,7 @@ name: Balises Digne
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/15 * * * *'
+      - cron: '*/15 * * * *'
 
 permissions:
   contents: write
