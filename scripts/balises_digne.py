@@ -32,7 +32,7 @@ PIPER_CMD = [os.environ.get("PIPER", r"C:\Piper\piper.exe")] if os.name == "nt" 
 LOGFILE = ROOT / "balises_digne.log"
 
 ABSENT_ANDRAN = "Balise de l'Andran, mesure non disponible."
-ABSENT_MF = "Station Météo France de Digne, mesure non disponible."
+ABSENT_MF = "Vent vallée Digne les Bains, mesure non disponible."
 ABSENT_GLOBAL = f"{ABSENT_ANDRAN} {ABSENT_MF}"
 
 TTS_ENGINE = os.environ.get("TTS_ENGINE", "gtts").lower()
@@ -217,7 +217,7 @@ def lire_meteo_france(now):
             return False, 0, ABSENT_MF
 
         direction = formater_direction(heading)
-        phrase = f"Météo France Digne, {direction}, {round(wind)} kilomètre heure, {round(gust)} maximum."
+        phrase = f"Vent vallée Digne les Bains, {direction}, {round(wind)} kilomètre heure, {round(gust)} maximum."
         return True, measured, phrase
     except Exception as exc:
         log(f"[MF] Erreur : {exc}")
