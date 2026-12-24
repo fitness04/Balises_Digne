@@ -1,4 +1,4 @@
-nname: Balises Digne
+name: Balises Digne
 
 on:
   workflow_dispatch:
