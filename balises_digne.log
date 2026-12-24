@@ -761,3 +761,13 @@
 [2026-12-24 18:31:15 UTC] Voix : Google gTTS
 [2026-12-24 18:31:15 UTC] MP3 genere avec succes (74831 octets)
 [2026-12-24 18:31:15 UTC] ===== FIN NORMALE =====
+[2026-12-24 18:46:03 UTC] ===== DEMARRAGE BALISES DIGNE =====
+[2026-12-24 18:46:03 UTC] Lecture balise WindBird 2031
+[2026-12-24 18:46:04 UTC] [PIOU] Heure : 18:44:33 UTC (age 1.5 min) | Dir=112 Vent=1 Raf=2
+[2026-12-24 18:46:04 UTC] Lecture station Meteo-France 04070009
+[2026-12-24 18:46:05 UTC] [MF] Erreur : HTTPSConnectionPool(host='public-api.meteofrance.fr', port=443): Max retries exceeded with url: /public/DPObs/v2/station/infrahoraire-6m?id_station=04070009&format=geojson (Caused by NewConnectionError("HTTPSConnection(host='public-api.meteofrance.fr', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
+[2026-12-24 18:46:05 UTC] Bulletin valide=True | measurement_epoch=1798137873
+[2026-12-24 18:46:05 UTC] Phrase : Balise de l'Andran, este-sud-est, 1 kilomètre heure, 2 maximum. Vent vallée Digne les Bains, mesure non disponible.
+[2026-12-24 18:46:06 UTC] Voix : Google gTTS
+[2026-12-24 18:46:06 UTC] MP3 genere avec succes (61509 octets)
+[2026-12-24 18:46:06 UTC] ===== FIN NORMALE =====
