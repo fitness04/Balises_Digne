@@ -42,10 +42,12 @@ jobs:
           cache: "pip"
           cache-dependency-path: "**/scripts/balises_digne.py"
 
-      - name: Installer les dépendances Python
+      - name: Installer les dépendances Python et FFmpeg
         run: |
           python -m pip install --upgrade pip
-          python -m pip install requests piper-tts gTTS
+          python -m pip install requests piper-tts gTTS imageio-ffmpeg
+          FFMPEG_BIN=$(python -c "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())")
+          echo "FFMPEG=$FFMPEG_BIN" >> "$GITHUB_ENV"
 
       - name: Vérifier les fichiers et les outils
         run: |
@@ -55,13 +57,12 @@ jobs:
           test -s models/model.onnx.json
           python -m piper --help
           python -c "import gtts; print('gTTS OK', gtts.__version__)"
-          ffmpeg -version
+          "$FFMPEG" -version
 
       - name: Générer le bulletin
         env:
           PYTHONUNBUFFERED: "1"
           PIPER_MODEL: ${{ github.workspace }}/models/model.onnx
-          FFMPEG: ffmpeg
           TTS_ENGINE: gtts
           MF_APP_ID: ${{ secrets.MF_APP_ID }}
         run: timeout 90s python scripts/balises_digne.py
