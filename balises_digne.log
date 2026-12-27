@@ -1197,3 +1197,13 @@
 [2026-12-27 23:01:28 UTC] Voix : Google gTTS
 [2026-12-27 23:01:28 UTC] MP3 genere avec succes (62763 octets)
 [2026-12-27 23:01:28 UTC] ===== FIN NORMALE =====
+[2026-12-27 23:15:53 UTC] ===== DEMARRAGE BALISES DIGNE =====
+[2026-12-27 23:15:53 UTC] Lecture balise WindBird 2031
+[2026-12-27 23:15:53 UTC] [PIOU] Erreur : 410 Client Error: Gone for url: http://api.pioupiou.fr/v1/live/2031
+[2026-12-27 23:15:53 UTC] Lecture station Meteo-France 04070009
+[2026-12-27 23:15:55 UTC] [MF] Heure : 23:12:00 UTC (age 3.9 min) | Dir=40 Vent=8.6 Raf=14.4
+[2026-12-27 23:15:55 UTC] Bulletin valide=True | measurement_epoch=1798413120
+[2026-12-27 23:15:55 UTC] Phrase : Balise de l'Andran, mesure non disponible. Vent vallée Digne les Bains, nord-est, 9 kilomètre heure, 14 maximum.
+[2026-12-27 23:15:56 UTC] Voix : Google gTTS
+[2026-12-27 23:15:56 UTC] MP3 genere avec succes (62136 octets)
+[2026-12-27 23:15:56 UTC] ===== FIN NORMALE =====
