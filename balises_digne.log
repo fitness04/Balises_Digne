@@ -1152,3 +1152,17 @@
 [2026-12-27 05:31:15 UTC] Voix : Google gTTS
 [2026-12-27 05:31:15 UTC] MP3 genere avec succes (78123 octets)
 [2026-12-27 05:31:15 UTC] ===== FIN NORMALE =====
+[2026-12-27 05:45:59 UTC] ===== DEMARRAGE BALISES DIGNE =====
+[2026-12-27 05:45:59 UTC] Lecture balise WindBird 2031
+[2026-12-27 05:45:59 UTC] [PIOU] Heure : 05:43:16 UTC (age 2.7 min) | Dir=338 Vent=6 Raf=9
+[2026-12-27 05:45:59 UTC] Lecture station Meteo-France 04070009
+[2026-12-27 05:46:01 UTC] [MF] Heure : 05:42:00 UTC (age 4.0 min) | Dir=340 Vent=6.8 Raf=12.6
+[2026-12-27 05:46:01 UTC] Bulletin valide=True | measurement_epoch=1798350120
+[2026-12-27 05:46:01 UTC] Phrase : Balise de l'Andran, nord-nord-ouest, 6 kilomètre heure, 9 maximum. Vent vallée Digne les Bains, nord-nord-ouest, 7 kilomètre heure, 13 maximum.
+[2026-12-27 05:46:01 UTC] gTTS essai 1 echoue : 429 (Too Many Requests) from TTS API. Probable cause: Unknown
+[2026-12-27 05:46:04 UTC] gTTS essai 2 echoue : 429 (Too Many Requests) from TTS API. Probable cause: Unknown
+[2026-12-27 05:46:11 UTC] gTTS essai 3 echoue : 429 (Too Many Requests) from TTS API. Probable cause: Unknown
+[2026-12-27 05:46:20 UTC] gTTS indisponible (429 (Too Many Requests) from TTS API. Probable cause: Unknown), repli sur Piper
+[2026-12-27 05:46:21 UTC] Voix : Piper
+[2026-12-27 05:46:21 UTC] MP3 genere avec succes (87057 octets)
+[2026-12-27 05:46:21 UTC] ===== FIN NORMALE =====
