@@ -873,3 +873,13 @@
 [2026-12-29 00:01:46 UTC] Voix : Google gTTS
 [2026-12-29 00:01:46 UTC] MP3 genere avec succes (78123 octets)
 [2026-12-29 00:01:46 UTC] ===== FIN NORMALE =====
+[2026-12-29 00:16:01 UTC] ===== DEMARRAGE BALISES DIGNE =====
+[2026-12-29 00:16:01 UTC] Lecture balise WindBird 2031
+[2026-12-29 00:16:02 UTC] [PIOU] Heure : 00:06:54 UTC (age 9.1 min) | Dir=45 Vent=1 Raf=4
+[2026-12-29 00:16:02 UTC] Lecture station Meteo-France 04070009
+[2026-12-29 00:16:04 UTC] [MF] Heure : 00:12:00 UTC (age 4.0 min) | Dir=20 Vent=2.2 Raf=6.5
+[2026-12-29 00:16:04 UTC] Bulletin valide=True | measurement_epoch=1798502814
+[2026-12-29 00:16:04 UTC] Phrase : Balise de l'Andran, nord-est, 1 kilomètre heure, 4 maximum. Vent vallée Digne les Bains, nord-nord-est, 2 kilomètre heure, 6 maximum.
+[2026-12-29 00:16:05 UTC] Voix : Google gTTS
+[2026-12-29 00:16:05 UTC] MP3 genere avec succes (76085 octets)
+[2026-12-29 00:16:05 UTC] ===== FIN NORMALE =====
